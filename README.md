@@ -5,7 +5,7 @@
 
 - Building **AI-powered full-stack applications** focused on thoughtful user experiences
 
-- Ask me about **C++, DSA, MERN Stack Development**
+- Ask me about **Java, Spring Boot, Microservices, DSA, MERN Stack Development**
 
 - How to reach me **vaibhavvpatil132@gmail.com**
 
@@ -24,18 +24,19 @@
 
 <h3 align="left">Languages</h3>
 
-[![My Skills](https://skillicons.dev/icons?i=js,ts,cpp&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=java,js,ts,cpp&theme=dark)](https://skillicons.dev)
 
 [![My Skills](https://skillicons.dev/icons?i=html,css,dart&theme=dark)](https://skillicons.dev)
 
 <h3 align="left">Technologies</h3>
 
-[![My Skills](https://skillicons.dev/icons?i=react,nodejs,express,redux,mongodb,&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=spring,hibernate,kafka,postgres,mysql,mongodb,redis,react&theme=dark)](https://skillicons.dev)
 
-[![My Skills](https://skillicons.dev/icons?i=flutter,mysql,tailwind,next,redis,&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=nodejs,express,next,redux,tailwind,bootstrap,flutter&theme=dark)](https://skillicons.dev)
 
 <h3 align="left">Software and Tools</h3>
 
-[![My Skills](https://skillicons.dev/icons?i=vscode,git,github,gitlab,figma,postman,&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=git,github,githubactions,docker,jenkins,maven,gitlab,postman&theme=dark)](https://skillicons.dev)
 
-[![My Skills](https://skillicons.dev/icons?i=bootstrap,vite,androidstudio,netlify,vercel,&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=idea,vscode,androidstudio,vite,vercel,netlify,figma&theme=dark)](https://skillicons.dev)
+
